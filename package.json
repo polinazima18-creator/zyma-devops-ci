@@ -1,0 +1,11 @@
+{
+  "name": "zyma-devops-ci",
+  "version": "1.0.0",
+  "description": "GitHub Actions CI workflow demo",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "Polina Zyma",
+  "license": "MIT"
+}
